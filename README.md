@@ -1,1 +1,2 @@
 # Python-Assignment-1-String-Tuples
+This assignment focuses on the basic concepts of Python data structures, particularly Strings and Tuples. It covers string concatenation, slicing, indexing, and commonly used string methods such as uppercase, lowercase, capitalize, count, and replace. It also explores tuple creation, concatenation, repetition, and accessing elements using indexing and slicing. The assignment helps develop a basic understanding of Python programming and its data manipulation techniques.
